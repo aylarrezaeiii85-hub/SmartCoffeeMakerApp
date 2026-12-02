@@ -1,0 +1,10 @@
+{
+  "description": "Control a smart coffee maker, customize drinks, save recipes, track machine supplies, and monitor brewing from a polished mobile experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
